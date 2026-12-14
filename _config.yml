@@ -29,7 +29,17 @@ theme_mode:
 toc: true
 
 comments:
-  provider:
+  provider: giscus
+  giscus:
+    repo: elvishan2008/elvishan2008.github.io
+    repo_id: R_kgDOWSePfA
+    category: Announcements
+    category_id: DIC_kwDOWSePfM4DNaQ_
+    mapping: pathname
+    strict: 1
+    input_position: bottom
+    lang: ko
+    reactions_enabled: 1
 
 pwa:
   enabled: true
