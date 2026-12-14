@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Claude Code 에 퇴근 후 개발을 맡기기까지"
-date: 2026-12-14 21:00:00 +0900
+date: 2026-12-14 13:00:00 +0900
 categories: [ai, workflow]
 tags: [claude-code, automation, ci]
 ---
